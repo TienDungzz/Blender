@@ -1,0 +1,25 @@
+{
+  "name": "blender-model-library",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Meshy + Blender 3D characters, Mixamo rigging, Character Studio viewer, and asset validation",
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "scripts": {
+    "check:skills": "node scripts/check-character-skills.mjs",
+    "catalog": "node scripts/build-glb-catalog.mjs",
+    "test:viewer": "node --test tests/catalog-filters.test.mjs tests/viewer-encoding.test.mjs",
+    "predev": "npm run catalog",
+    "prestart": "npm run catalog",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "npm run check:assets && npm run check:gltf",
+    "check:assets": "node scripts/check-assets.mjs",
+    "check:gltf": "node scripts/validate-meshy-glbs.mjs",
+    "setup:validator": "npm install --prefix .npm-cache/model-tools --ignore-scripts --no-audit --no-fund gltf-validator@2.0.0-dev.3.10"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.1.0"
+  }
+}

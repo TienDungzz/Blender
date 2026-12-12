@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "project": { "name": "Blender Character Studio (Meshy)", "kind": "3d-assets" },
+  "checks": ["assets"],
+  "code": { "maxFunctionLines": 60 },
+  "assets": {
+    "enabled": false,
+    "reason": "Chưa đóng gói bản runtime trong public/models; các GLB đang kiểm định bằng npm run check:gltf.",
+    "roots": ["public/models"],
+    "maxFileBytes": 5242880,
+    "maxTotalBytes": 15728640,
+    "allowedExtensions": [".glb", ".png", ".jpg", ".webp"],
+    "forbiddenExtensions": [".blend", ".blend1", ".fbx", ".obj", ".psd"]
+  }
+}
