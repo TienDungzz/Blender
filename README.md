@@ -36,4 +36,4 @@ npm run test:viewer    # Kiểm thử bộ lọc & UTF-8 tiếng Việt
 npm run check          # Kiểm định Khronos glTF Validator cho các GLB Meshy
 ```
 
-Khi tạo hoặc chỉnh sửa nhân vật phải tuân thủ [AGENTS.md](AGENTS.md) và [quy trình 5 skill & kiểm thử](docs/3d/character-workflow.md).
+Khi tạo hoặc chỉnh sửa nhân vật phải tuân thủ [AGENTS.md](AGENTS.md), [quy trình 5 skill & kiểm thử](docs/3d/character-workflow.md), [tài liệu pipeline Meshy](art/work/meshy-characters/README.md) và ghi lại thay đổi tại [CHANGELOG.md](CHANGELOG.md).

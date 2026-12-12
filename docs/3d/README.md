@@ -29,7 +29,7 @@ docs/
     performance-report.md    # Báo cáo đo của dự án, dùng mẫu ở cuối trang
 ```
 
-- Giữ nguồn `.blend`, `.fbx`, `.psd` và texture gốc ngoài thư mục runtime. Hai file `.blend` hiện có trong `art/characters/` là nguồn; quy chuẩn này không chỉnh sửa hoặc xuất lại chúng.
+- Giữ nguồn `.blend`, `.fbx`, `.psd` và file tải gốc trong `art/work/<asset>/raw/` ngoài thư mục runtime; mọi chỉnh sửa làm trên bản sao riêng.
 - Ưu tiên `.glb` để đóng gói thuận tiện; `.gltf` được dùng khi có lý do tách resource. Tên file dùng `kebab-case`, có tên miền nghiệp vụ; không dùng `final-final-2.glb`.
 - Mỗi asset phải truy ra nguồn, người phụ trách, quyền sử dụng, tỷ lệ/đơn vị, các animation cần dùng và phiên bản xuất. Lưu thông tin trong báo cáo hoặc manifest của dự án.
 - Thư mục runtime phải chỉ chứa bản dùng thực tế và resource phụ thuộc. Không giữ bản backup, bản xuất cũ hoặc asset chưa dùng; không tạo thư mục rỗng để đủ sơ đồ.
