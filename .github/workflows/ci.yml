@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify mandatory Blender skills and workflow docs
+        run: npm run check:skills
+
+      - name: Verify viewer syntax and UTF-8 tests
+        run: |
+          node --check viewer.mjs
+          npm run catalog
+          npm run test:viewer
+
+      - name: Setup Khronos glTF Validator and validate Meshy GLBs
+        run: |
+          npm run setup:validator
+          npm run check
