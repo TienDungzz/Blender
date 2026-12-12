@@ -1,9 +1,9 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
-$root = 'c:\Users\trant\Desktop\Source\Blender'
+$root = (Resolve-Path (Join-Path $PSScriptRoot '..\..\..')).Path
 $srcDir = Join-Path $root 'docs\Blender_Master_Character_V3_Complete'
-$outRoot = Join-Path $root 'art\work\meshy-characters\inputs'
+$outRoot = Join-Path $PSScriptRoot 'inputs'
 
 function Save-CleanViews {
   param(

@@ -7,8 +7,8 @@ from collections import deque
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 
-RAW_GLB = r'c:\Users\trant\Desktop\Source\Blender\art\work\meshy-characters\female\raw\meshy-3cd55583.glb'
-OUT_DIR = r'c:\Users\trant\Desktop\Source\Blender\art\work\meshy-characters\female'
+OUT_DIR = os.path.dirname(os.path.abspath(__file__))
+RAW_GLB = os.path.join(OUT_DIR, 'raw', 'meshy-3cd55583.glb')
 REVIEW_DIR = os.path.join(OUT_DIR, 'review-fixed')
 OUT_BLEND = os.path.join(OUT_DIR, 'female-fixed.blend')
 OUT_GLB = os.path.join(OUT_DIR, 'female-fixed.glb')
