@@ -1,0 +1,83 @@
+{
+  "blender_version": "4.5.15 LTS",
+  "rigged_base": {
+    "armature_count": 1,
+    "bone_count": 42,
+    "finger_bone_count": 16,
+    "sample_bones": [
+      "mixamorig:Hips",
+      "mixamorig:Spine",
+      "mixamorig:Spine1",
+      "mixamorig:Spine2",
+      "mixamorig:Neck",
+      "mixamorig:Head",
+      "mixamorig:HeadTop_End",
+      "headfront",
+      "mixamorig:LeftShoulder",
+      "mixamorig:LeftArm",
+      "mixamorig:LeftForeArm",
+      "mixamorig:LeftHand",
+      "mixamorig:LeftHandThumb1",
+      "mixamorig:LeftHandThumb2",
+      "mixamorig:LeftHandThumb3"
+    ],
+    "mesh_count": 2,
+    "vertices": 23414,
+    "unweighted_vertices": 42,
+    "max_influences_per_vertex": 4,
+    "max_weight_sum_error": 0.0,
+    "bounds_min": [
+      -0.9511,
+      -1.0,
+      -1.0
+    ],
+    "bounds_max": [
+      0.9511,
+      1.0,
+      1.75
+    ],
+    "height_m": 2.75
+  },
+  "walking": {
+    "actions": [
+      [
+        "Walking",
+        0.0,
+        24.8
+      ]
+    ],
+    "sampled_frame": 8,
+    "bounds_min": [
+      -0.9511,
+      -1.0,
+      -1.0
+    ],
+    "bounds_max": [
+      0.9511,
+      1.0,
+      1.7148
+    ],
+    "height_m": 2.7148
+  },
+  "running": {
+    "actions": [
+      [
+        "Running",
+        0.0,
+        15.2
+      ]
+    ],
+    "sampled_frame": 5,
+    "bounds_min": [
+      -0.9511,
+      -1.0,
+      -1.0
+    ],
+    "bounds_max": [
+      0.9511,
+      1.0,
+      1.708
+    ],
+    "height_m": 2.708
+  }
+}
