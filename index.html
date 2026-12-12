@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Character Studio · Thư viện nhân vật</title>
+<link rel="stylesheet" href="viewer.css?v=clean-1">
+<script type="module" src="/node_modules/@google/model-viewer/dist/model-viewer.min.js"></script>
+<script type="module" src="viewer.mjs?v=clean-1"></script>
+<body>
+<aside><header><span class="eyebrow">BLENDER COLLECTION</span><h1>Character Studio<span>.</span></h1><p>Thư viện nhân vật 3D · Chọn một model để khám phá.</p></header>
+<label for="search">Tìm model hoặc tên file</label><input id="search" type="search" placeholder="Ví dụ: Nam, Nữ, Mixamo…">
+<div class="filters">
+<label>Loại tài nguyên<select id="filter-category"><option value="">Tất cả loại</option></select></label>
+<label>Nguồn<select id="filter-source"><option value="">Tất cả nguồn</option><option value="meshy">Meshy Studio</option></select></label>
+<label>Trạng thái<select id="filter-state"><option value="">Tất cả trạng thái</option><option value="animated">Có animation</option><option value="rigged">Có rig</option><option value="static">Không animation</option></select></label>
+<label>Sắp xếp<select id="filter-sort"><option value="default">Mặc định</option><option value="name">Tên A–Z</option><option value="small">Dung lượng tăng dần</option><option value="large">Dung lượng giảm dần</option></select></label>
+</div><div class="result-bar"><span id="result-count" aria-live="polite"></span><button id="clear-filters">Xóa lọc</button></div>
+<p id="catalog-notice" class="notice" hidden></p><nav id="characters" aria-label="Danh sách model GLB"></nav><p id="empty" hidden>Không có GLB phù hợp. Thử xóa bộ lọc.</p><footer></footer></aside>
+<main><div class="topbar"><span>THƯ VIỆN / <strong id="current">Nhân vật</strong></span><button id="theme">Nền tối</button></div><section class="stage" aria-label="Khung xem 3D"><model-viewer id="viewer" camera-controls shadow-intensity="1" exposure="1" interaction-prompt="auto" touch-action="pan-y" environment-image="neutral" camera-orbit="0deg 80deg auto" field-of-view="30deg"><div slot="progress-bar" id="progress">Đang tải nhân vật…</div></model-viewer><div id="error" role="alert" hidden>Không tải được nhân vật. <button id="retry">Thử lại</button></div><div class="caption"><span class="eyebrow">CHARACTER PREVIEW</span><h2 id="name"></h2><p id="details"></p></div><div class="tools"><button id="rotate" aria-pressed="false">Tự xoay</button><button id="reset">Đặt lại góc nhìn</button><a id="download" download>Tải GLB</a></div></section><div class="hint">Kéo để xoay · Cuộn để thu phóng · Shift + kéo để di chuyển</div><p id="status" class="sr-only" aria-live="polite"></p></main>
+</body></html>
