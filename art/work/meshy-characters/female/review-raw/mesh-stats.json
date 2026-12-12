@@ -1,0 +1,29 @@
+{
+  "source": "c:\\Users\\trant\\Desktop\\Source\\Blender\\art\\work\\meshy-characters\\female\\raw\\meshy-3cd55583.glb",
+  "blender_version": "4.5.15 LTS",
+  "mesh_count": 1,
+  "mesh_names": [
+    "Mesh_0"
+  ],
+  "vertices": 31401,
+  "polygons": 45000,
+  "triangles": 45000,
+  "materials": [
+    "Material_0"
+  ],
+  "bounds_min": [
+    -0.8202,
+    -0.3418,
+    -0.9512
+  ],
+  "bounds_max": [
+    0.8202,
+    0.3452,
+    0.9514
+  ],
+  "dimensions_m": [
+    1.6403,
+    0.687,
+    1.9025
+  ]
+}

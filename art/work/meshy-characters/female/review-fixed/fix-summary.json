@@ -1,0 +1,19 @@
+{
+  "target_height_m": 1.7,
+  "deleted_cap_faces": 2339,
+  "bottom_debris_deleted": 2806,
+  "palm_pixels_cleaned": 18829,
+  "sampled_skin_rgb": [
+    0.886,
+    0.749,
+    0.725
+  ],
+  "objects": [
+    "Female_Gown_Main",
+    "Female_Skirt_Lining",
+    "Female_Legs",
+    "Female_Shoes"
+  ],
+  "output_glb": "c:\\Users\\trant\\Desktop\\Source\\Blender\\art\\work\\meshy-characters\\female\\female-fixed.glb",
+  "output_glb_bytes": 15644048
+}
