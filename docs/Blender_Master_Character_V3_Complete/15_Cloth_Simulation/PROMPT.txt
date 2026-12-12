@@ -1,0 +1,9 @@
+STAGE 15 — CLOTH AND GARMENT MOTION
+
+Inputs: 02_Female/Clothing_Shoes/Skirt_Layers.png; 04_Technical/Dress_Layer_Diagram.png, Cloth_Motion.png and Dress_Motion.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Use simplified simulation proxy meshes; pin waist and appropriate attachment seams; set collisions, self-collision and solver quality as scene-dependent. Separate lining and tulle or use controlled proxy to avoid excessive intersections. Bind decorative geometry to simulated surface; do not simulate each bead. Cache idle/walk/turn/sit tests. For web create skirt bone chains or limited corrective morphs and bake compatible animation; live cloth cache does not export to glTF.
+
+Deliverables and gate: Cloth_v###.blend; cache path/version documentation; check penetration, hem, pin stability and playback.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

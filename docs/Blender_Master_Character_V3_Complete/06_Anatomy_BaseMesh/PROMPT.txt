@@ -1,0 +1,9 @@
+STAGE 06 — ANATOMY AND BASE MESH
+
+Inputs: 03_Anatomy; 04_Technical/Base_Mesh.png and Base_Mesh_Topology.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Build editable anatomically plausible base meshes in A-pose, with facial and limb deformation zones. Align shoulder, elbow, wrist, hip, knee and ankle joints; fingers and toes have usable loops. Treat poster measurements other than locked height as proposed only. Avoid baking clothing shape into body. Keep body hidden underneath garments only on export copies if safe.
+
+Deliverables and gate: Base_mesh_v###.blend; height report and joint landmarks; check nonmanifold edges, normals, symmetry, neutral pose.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

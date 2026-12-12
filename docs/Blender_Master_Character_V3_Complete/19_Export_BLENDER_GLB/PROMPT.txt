@@ -1,0 +1,9 @@
+STAGE 19 — DELIVERABLES AND EXPORT
+
+Inputs: approved native master and optimized web scene. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Save editable .blend per character and combined scene, pack permitted external textures or document paths; include simulation caches separately if needed. Export GLB and separate glTF + bin + textures per character and combined; metric, verify orientation and scale with independent viewer. Export deform skeleton, skin, morphs, named baked actions; glTF cannot carry native controls, drivers or live cloth/hair solver. Check exporter settings against installed Blender version. Reimport/export-viewer test, validate glTF and all external dependencies.
+
+Deliverables and gate: Actual .blend/.glb/.gltf plus dependencies and validation reports in 23_Output. Do not fabricate files or tests.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

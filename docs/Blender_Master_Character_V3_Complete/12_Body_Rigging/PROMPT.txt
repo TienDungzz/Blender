@@ -1,0 +1,9 @@
+STAGE 12 — ADVANCED BODY RIG
+
+Inputs: 03_Anatomy/Joint_Landmarks.png; 04_Technical/Rig_Skeleton.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Build deform skeleton plus separate controls with consistent naming and bone roll. IK/FK arms and legs, pole targets, foot roll, twist support, fingers, pelvis/spine/neck; weight garments and body. Normalize weights, use corrective shapes where needed. Keep export deform rig distinct from UI controls.
+
+Deliverables and gate: Body_rig_v###.blend; pose test actions; inspect weight sums, knees/elbows, shoulders, wrists, feet and clothing.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

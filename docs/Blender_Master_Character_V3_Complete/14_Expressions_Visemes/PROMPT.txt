@@ -1,0 +1,9 @@
+STAGE 14 — EXPRESSION AND LIP-SYNC TARGET LIBRARY
+
+Inputs: 04_Technical/Facial_Expressions_Both_8.png; Facial_Expressions_Overview.png; Visemes_15_Overview.png; Visemes_Both_Overview.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create and test 12 expression presets per character: neutral, subtle smile, broad smile, laugh, sadness, anger, surprise, fear, disgust, squint, wink left, eyes closed. Create 15 named viseme targets: sil, PP, FF, TH, DD, kk, CH, SS, nn, RR, aa, E, ih, oh, ou. This proposed common mapping is not a complete language-specific phoneme model; map Vietnamese dialogue separately and tune coarticulation. Existing images are small and incomplete; use them only as cues. Build independent targets, not image-to-shape automation.
+
+Deliverables and gate: Expression_Viseme_v###.blend; per-character target list and rendered contact sheets; test short speech, transitions and neutral return.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

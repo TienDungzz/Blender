@@ -1,0 +1,9 @@
+STAGE 18 — WEB OPTIMIZATION
+
+Inputs: approved master assets and test report. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Duplicate export scene; preserve native master. Proposed budget 60k–100k triangles per character, 1K–2K textures, tune after measuring target device. Use hair cards, baked microdetail, simplified gems and skirt rig, compatible PBR and alpha. Preserve skin weights and morph target topology; do not apply destructive modifiers to shape-key meshes without testing. Record triangle count, texture bytes, draw calls/material count and file size.
+
+Deliverables and gate: Web_optimized_v###.blend; performance metrics and visual comparison; test device/browser before claiming target performance.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

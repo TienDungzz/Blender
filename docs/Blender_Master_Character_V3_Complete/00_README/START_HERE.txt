@@ -1,0 +1,1 @@
+Mở README_VI.md trước. Master prompt: ../01_Master_Instruction/MASTER_PROMPT.txt. Thiết kế khóa: ../03_Character_Lock/LOCK.md. Ảnh: ../02_Reference_Images/. Prompt 04–20 theo thứ tự. Không có model hoàn chỉnh.

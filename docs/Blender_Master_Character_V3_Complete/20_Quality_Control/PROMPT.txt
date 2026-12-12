@@ -1,0 +1,9 @@
+STAGE 20 — FINAL QA AND HANDOFF
+
+Inputs: all actual output and evidence log. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Run checklist.csv; record pass/fail/not tested, evidence filename and issue. Check file reopen, heights barefoot, silhouette, design lock, anatomy, garment separation, textures, rig deformation, facial/viseme tests, cloth/hair native caches, web alpha and morphs, export animation, dependencies and device performance. Record all inferred details and limitations. A failed or untested critical item blocks final acceptance.
+
+Deliverables and gate: QA_report.md and updated checklist, output manifest with actual file sizes and version. Report incomplete work transparently.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

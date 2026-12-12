@@ -1,0 +1,9 @@
+STAGE 08 — HAIR GEOMETRY AND CARDS
+
+Inputs: 02_Male/Hair; 02_Female/Hair; both Head_9 folders. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create fitted scalp, guide curves and coherent hair flow. Male short swept-up hair with tapered sides; female low bun with face-framing strands. Build editable hair curves for native render and separate textured cards/mesh for web. Preserve silhouette, hairline and bun shape; infer obscured flow consistently.
+
+Deliverables and gate: Hair_v###.blend; front/back/top renders; check scalp coverage, card alpha, strand direction and clipping.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

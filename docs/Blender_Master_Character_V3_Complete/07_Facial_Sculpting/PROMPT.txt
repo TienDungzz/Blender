@@ -1,0 +1,9 @@
+STAGE 07 — FACE AND ORAL ANATOMY
+
+Inputs: 02_Male/Head_9; 02_Female/Head_9; 01_Master/Photo_Crops; 04_Technical/Eyes_and_Mouth.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Use photo for observed details, Master 01 for stylized design, head views for qualitative profile. Sculpt cranium, eyelids, nose, lips, jaw and ears; separate eyeballs, cornea/iris, upper/lower teeth and tongue. Maintain neutral mouth closure and eyelid contact; no exaggerated features. Hidden oral anatomy is generic proposed geometry.
+
+Deliverables and gate: Face_sculpt_v###.blend; front/profile/45-degree neutral renders; verify gaze, eyelid closure and mouth cavity.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

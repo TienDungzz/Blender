@@ -1,0 +1,9 @@
+STAGE 17 — ANIMATION INTEGRATION
+
+Inputs: approved body/facial rig and cloth/hair checkpoints. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create test actions idle, walk cycle, turn, sit, arm raise, finger grip, blink/smile and short lip-sync. Proposed 24 or 30 fps, document selected rate. Check transitions, IK/FK switching, foot contacts, cloth and hair collisions, morph combinations. Bake export-compatible skeletal and morph actions on copies.
+
+Deliverables and gate: Animation_test_v###.blend; render/playblast and per-action pass/fail report; log cache dependencies.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

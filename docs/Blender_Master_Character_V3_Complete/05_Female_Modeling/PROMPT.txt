@@ -1,0 +1,9 @@
+STAGE 05 — FEMALE CHARACTER BLOCKOUT
+
+Inputs: 02_Female/Body_9; 01_Master/Photo_Crops/Female_Face.png, Female_Bodice.png, Female_Floral.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create Female_Master, separate body/head/eyes, scalp, bun, bodice, puff sleeves, lining, skirt layers, floral applique, stones, earrings and shoe proxies. Height 1.670 m barefoot; heels add height. Keep rectangular geometric navy bands and dark sleeve mass of Master 01; do not use alternate V-pattern. Create a single inference log for back, closure and layers.
+
+Deliverables and gate: Female_blockout_v###.blend; front/side/back test renders; check master silhouette, sleeves and floor clearance.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

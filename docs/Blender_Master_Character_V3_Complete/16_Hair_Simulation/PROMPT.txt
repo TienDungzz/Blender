@@ -1,0 +1,9 @@
+STAGE 16 — HAIR MOTION
+
+Inputs: both Hair folders; existing approved hair meshes. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Use guide/proxy dynamics in native Blender, constrain roots and bun; limit loose strands to plausible motion. Check collision with head, shoulders and jewelry. Web uses small bone chains or static cards plus baked bone animation where necessary. Live curve dynamics are native only.
+
+Deliverables and gate: Hair_sim_v###.blend; guide/cache documentation; tests for head turn and return to rest.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

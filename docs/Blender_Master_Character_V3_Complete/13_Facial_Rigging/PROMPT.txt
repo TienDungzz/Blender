@@ -1,0 +1,9 @@
+STAGE 13 — FACIAL RIG AND CORRECTIVE SHAPES
+
+Inputs: both Head_9 folders; 04_Technical/Eyes_and_Mouth.png and Facial_Expressions_Overview.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create stable Basis and named shape keys for blink L/R, brow up/down L/R, squint, smile/frown L/R, lip pucker, jaw open, cheek and mouth corner actions; eye controls and jaw/teeth/tongue rig. Use independent channels and corrective combinations. Keep vertex order unchanged. Export morph targets and bake supported driven animation rather than expecting drivers to transfer.
+
+Deliverables and gate: Facial_rig_v###.blend; shape-key inventory; test neutral return, left/right isolation, eyelid seal, teeth and combined poses.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

@@ -1,0 +1,122 @@
+﻿File,Width_px,Height_px,Type,Source_file,Note
+01_Master/00_Original_Photo.png,941,2048,Original photo,image.png,Ảnh người dùng cung cấp; trang phục nhìn thấy trực tiếp.
+01_Master/01_Master_01_LOCKED.png,1536,1024,AI master,a_wide_image_showing_two_side_by_side_3x3_characte.png,Bảng số 1 đã chọn. Thiết kế ưu tiên; không phải ảnh thực.
+01_Master/02_Body_Head_Supplement.png,1536,1024,AI supplement,a_composite_reference_board_in_a_clean_studio_styl.png,Tham khảo khuôn mặt; có thể khác bảng chuẩn.
+01_Master/Photo_Crops/Male_Face.png,299,390,Photo crop,image.png,"Cắt từ ảnh gốc, giữ nguyên pixel; có thể còn vật che."
+01_Master/Photo_Crops/Female_Face.png,296,356,Photo crop,image.png,"Cắt từ ảnh gốc, giữ nguyên pixel; có thể còn vật che."
+01_Master/Photo_Crops/Male_Collar.png,345,257,Photo crop,image.png,"Cắt từ ảnh gốc, giữ nguyên pixel; có thể còn vật che."
+01_Master/Photo_Crops/Female_Bodice.png,579,486,Photo crop,image.png,"Cắt từ ảnh gốc, giữ nguyên pixel; có thể còn vật che."
+01_Master/Photo_Crops/Female_Floral.png,499,781,Photo crop,image.png,"Cắt từ ảnh gốc, giữ nguyên pixel; có thể còn vật che."
+02_Male/Body_9_Sheet.png,753,995,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,Cắt nguyên bảng chuẩn số 1.
+02_Male/Body_9/000_Front.png,267,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/045_Front_Left.png,242,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/090_Left.png,232,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/135_Back_Left.png,267,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/180_Back.png,242,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/225_Back_Right.png,232,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/270_Right.png,267,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/315_Front_Right.png,242,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Body_9/Top.png,232,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Male/Head_9_Sheet.png,752,426,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Head_9/000_Front.png,262,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/045_Front_Left.png,238,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/090_Left.png,240,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/135_Back_Left.png,262,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/180_Back.png,238,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/225_Back_Right.png,240,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/270_Right.png,262,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/315_Front_Right.png,238,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Head_9/Top.png,240,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Body_9_Sheet.png,753,995,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,Cắt nguyên bảng chuẩn số 1.
+02_Female/Body_9/000_Front.png,267,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/045_Front_Left.png,248,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/090_Left.png,226,336,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/135_Back_Left.png,267,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/180_Back.png,248,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/225_Back_Right.png,226,314,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/270_Right.png,267,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/315_Front_Right.png,248,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Body_9/Top.png,226,333,AI crop,a_wide_image_showing_two_side_by_side_3x3_characte.png,"Cắt bảng chuẩn số 1; nhãn góc theo bảng, không phải camera đã hiệu chuẩn."
+02_Female/Head_9_Sheet.png,752,426,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Head_9/000_Front.png,255,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/045_Front_Left.png,248,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/090_Left.png,237,135,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/135_Back_Left.png,255,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/180_Back.png,248,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/225_Back_Right.png,237,134,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/270_Right.png,255,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/315_Front_Right.png,248,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Female/Head_9/Top.png,237,145,AI crop,a_composite_reference_board_in_a_clean_studio_styl.png,Góc cận đầu AI; ưu tiên kiểm tra lại mặt với ảnh gốc.
+02_Male/Clothing_Shoes/Back_Shirt.png,364,260,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Collar.png,205,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Chest_Badge.png,145,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Buttons.png,118,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Cuff.png,132,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Belt.png,143,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Jeans_Front_Pocket.png,166,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Jeans_Back_Pocket.png,168,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Shoe_Side.png,160,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Shoe_Front.png,161,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Clothing_Shoes/Shoe_Back.png,129,252,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Clothing_Shoes/Back_Bodice.png,315,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Front_Bodice.png,391,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Back_Zipper.png,252,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Puff_Sleeve.png,286,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Waist.png,282,229,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Skirt_Layers.png,242,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Tulle_Macro.png,147,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Flower_01.png,187,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Flower_02.png,178,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Blue_Gem.png,136,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Beadwork.png,123,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Shoe_Front.png,135,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Shoe_Side.png,142,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Shoe_Back.png,126,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Shoe_Sole.png,101,247,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Bun_Back.png,195,169,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Female/Clothing_Shoes/Hair_Earring_Side.png,195,170,AI crop,a_detailed_character_reference_collage_a_clean_st.png,"Mô phỏng bổ sung; không xác minh mặt sau, lớp váy, giày hay trang sức. Giữ hình dáng bảng số 1."
+02_Male/Hair/Hair_01.png,218,259,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Hair/Hair_02.png,178,259,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Hair/Hair_03.png,191,259,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Male/Hair/Hair_04.png,180,259,AI crop,a_high_resolution_composite_character_reference_bo.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Hair/Hair_01.png,195,198,AI crop,a_detailed_character_reference_collage_a_clean_st.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Hair/Hair_02.png,195,170,AI crop,a_detailed_character_reference_collage_a_clean_st.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Hair/Hair_03.png,195,169,AI crop,a_detailed_character_reference_collage_a_clean_st.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+02_Female/Hair/Hair_04.png,212,523,AI crop,a_detailed_character_reference_collage_a_clean_st.png,Ảnh cắt từ bảng AI; không phải góc quét 3D.
+03_Anatomy/Male_Body.png,640,343,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Female_Body.png,634,343,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Height_Comparison.png,259,343,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Joint_Landmarks.png,420,366,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Male_Hands.png,552,185,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Male_Feet.png,552,148,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Female_Hands.png,550,185,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+03_Anatomy/Female_Feet.png,550,148,AI crop,a_highly_detailed_studio_style_infographic_poster.png,Giải phẫu AI tham khảo. Chỉ chiều cao 175/167 cm là thông số đã khóa; các số đo khác là giả định.
+04_Technical/Body_Proportion.png,183,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Base_Mesh.png,261,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Facial_Expressions_Both_8.png,352,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Visemes_Both_Overview.png,215,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/PBR_Material_Swatches.png,242,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Cloth_Motion.png,257,204,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Male_Hands.png,145,247,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Female_Hands.png,145,243,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Male_Shoes.png,263,247,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Female_Shoes.png,263,243,AI crop,a_detailed_infographic_collage_poster_a_polished.png,"Ảnh bảng kỹ thuật nhỏ, chỉ định hướng; không phải texture, mesh hay dữ liệu rig."
+04_Technical/Facial_Expressions_Overview.png,475,164,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Visemes_15_Overview.png,244,164,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Eyes_and_Mouth.png,156,164,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Dress_Layer_Diagram.png,212,164,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/PBR_Swatches_Alternate.png,196,164,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Base_Mesh_Topology.png,423,126,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Rig_Skeleton.png,316,126,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+04_Technical/Dress_Motion.png,307,126,AI crop,a_highly_detailed_infographic_collage_and_folder_p.png,"Bảng AI tổng quan; nhãn, số lượng và hình dạng cần kiểm tra thủ công. Không dùng làm thông số chính xác."
+05_All_Generated_Sheets/01_a_clean_composite_reference_sheet_image_with_four.png,1536,1024,AI original sheet,a_clean_composite_reference_sheet_image_with_four.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/02_a_clean_studio_composite_reference_sheet_in_a_2_2.png,1312,1199,AI original sheet,a_clean_studio_composite_reference_sheet_in_a_2_2.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/03_a_clean_studio_style_character_turnaround_and_det.png,1536,1024,AI original sheet,a_clean_studio_style_character_turnaround_and_det.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/05_a_composite_reference_sheet_image_divided_into_fou.png,1536,1024,AI original sheet,a_composite_reference_sheet_image_divided_into_fou.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/06_a_detailed_character_reference_collage_a_clean_st.png,1536,1024,AI original sheet,a_detailed_character_reference_collage_a_clean_st.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/07_a_detailed_infographic_collage_poster_a_polished.png,1536,1024,AI original sheet,a_detailed_infographic_collage_poster_a_polished.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/08_a_high_resolution_composite_character_reference_bo.png,1536,1024,AI original sheet,a_high_resolution_composite_character_reference_bo.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/09_a_highly_detailed_character_model_reference_collag.png,1536,1024,AI original sheet,a_highly_detailed_character_model_reference_collag.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/10_a_highly_detailed_infographic_collage_and_folder_p.png,1536,1024,AI original sheet,a_highly_detailed_infographic_collage_and_folder_p.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/11_a_highly_detailed_studio_style_infographic_poster.png,1536,1024,AI original sheet,a_highly_detailed_studio_style_infographic_poster.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.
+05_All_Generated_Sheets/12_a_wide_composite_reference_sheet_style_image_on_a.png,1536,1024,AI original sheet,a_wide_composite_reference_sheet_style_image_on_a.png,Bản gốc AI không chỉnh sửa. Các phương án khác Master 1 chỉ để tham khảo; poster ghi số ảnh mục tiêu không phải số file thực tế.

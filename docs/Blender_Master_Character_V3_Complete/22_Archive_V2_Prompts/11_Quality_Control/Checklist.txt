@@ -1,0 +1,10 @@
+[ ] Master 01 only; no mixed designs
+[ ] Heights 1.75 m / 1.67 m barefoot
+[ ] 9 body + 9 head views per character approved
+[ ] Motifs, face, sleeve silhouette consistent
+[ ] Evidence log distinguishes verified/inferred
+[ ] Clean topology, UVs, normals, texture paths
+[ ] IK/FK, facial shapes, cloth/hair collision tested
+[ ] GLB skinning, morphs, animation, alpha and scale verified
+[ ] Web performance tested on target device
+[ ] No unsupported simulation claims

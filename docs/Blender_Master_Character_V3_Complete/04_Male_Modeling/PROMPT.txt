@@ -1,0 +1,9 @@
+STAGE 04 — MALE CHARACTER BLOCKOUT
+
+Inputs: 02_Male/Body_9; 01_Master/Photo_Crops/Male_Face.png and Male_Collar.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Create collection Male_Master, body base, head, eyes, hair proxy, shirt, jeans, belt, shoes and badge as separate named objects. Set anatomical barefoot height to 1.750 m, excluding hair and shoes. Match front/side/back silhouettes; do not trace inconsistent AI images blindly. Establish symmetrical rest mesh; preserve natural asymmetry only after blockout.
+
+Deliverables and gate: Male_blockout_v###.blend; three orthographic test renders; verify height, silhouette, floor and neutral A-pose.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

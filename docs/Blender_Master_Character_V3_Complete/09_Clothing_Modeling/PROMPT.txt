@@ -1,0 +1,9 @@
+STAGE 09 — CLOTHING AND ACCESSORIES
+
+Inputs: both Clothing_Shoes folders; original photo crops; 04_Technical/Dress_Layer_Diagram.png. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Male: separate shirt collar/cuffs/buttons/badge, back yoke (inferred), jeans seams/pockets, belt and shoe mesh. Female: separate bodice, puff sleeves, dark geometric bands, skirt lining and translucent layers; choose documented closure and layer count. Establish one UV motif layout, keep floral clusters consistent between angles; instance large gems, bake microbeads for export. Avoid alternate dress designs. Fit all clothes to rest body with simulation-ready collision clearance.
+
+Deliverables and gate: Clothing_v###.blend; garment piece list and motif map draft; test seams, intersections, sleeve volume and hem.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

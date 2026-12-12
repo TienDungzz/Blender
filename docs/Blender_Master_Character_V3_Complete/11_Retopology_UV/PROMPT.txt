@@ -1,0 +1,9 @@
+STAGE 11 — RETOPOLOGY, UV AND BAKING
+
+Inputs: 04_Technical/Base_Mesh_Topology.png; existing approved sculpt and clothing. Image shorthand 01_Master/02_Male/02_Female/03_Anatomy/04_Technical is inside 02_Reference_Images/.
+
+Task: Preserve high-poly sources; create deform-friendly quad topology around eyes/mouth/joints and efficient garment surfaces. UV unwrap with consistent texel density, documented mirrored UVs and padding. Bake normals/AO/other maps where needed; test cage and seams. Preserve shape-key topology; complete topology changes before facial rig.
+
+Deliverables and gate: Retopo_UV_v###.blend; triangle counts per mesh, UV overlap report, bake inspection; check deformations and normals.
+
+Shared rules: read 03_Character_Lock/LOCK.md and the image index before execution. Use paths relative to the project root. Report actual outputs, tests, unresolved discrepancies and inferred details. Save a new checkpoint; do not overwrite approved files. Never claim completion without inspecting output.

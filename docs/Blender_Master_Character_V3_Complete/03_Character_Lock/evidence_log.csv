@@ -1,0 +1,9 @@
+﻿Detail,Status,Source,Decision,Approval
+Heights,MASTER_DESIGN,User specification,1.75 / 1.67 m barefoot,LOCKED
+Front visible garments,PHOTO_VISIBLE,01_Master/00_Original_Photo.png,Match visible elements; Master 01 design authority,LOCKED DESIGN
+Male back yoke/pockets/shoes,AI_INFERRED,02_Male/Clothing_Shoes,Use one consistent design; not verified,REVIEW
+Female back/zipper/layers/shoes,AI_INFERRED,02_Female/Clothing_Shoes,Use Master 01 silhouette; avoid alternate V bodice,REVIEW
+Hidden flower map,AI_INFERRED,AI boards,"Choose one motif UV layout, not measured",REVIEW
+Other body dimensions,PROPOSED,03_Anatomy,Do not use poster measurements as fact,REVIEW
+Facial targets and oral anatomy,PROPOSED,04_Technical,Build and test actual geometry,REVIEW
+Additional external event photos,UNVERIFIED,No files in package,Not downloaded or verified,OPEN
