@@ -1,0 +1,67 @@
+{
+  "plan_version": "1.0",
+  "skeleton_template": "mixamo",
+  "heights_meters": {
+    "male": 1.75,
+    "female": 1.70,
+    "difference_cm": 5
+  },
+  "male": {
+    "inputs": [
+      "art/work/meshy-characters/inputs/male/000_Front.png",
+      "art/work/meshy-characters/inputs/male/090_Left.png",
+      "art/work/meshy-characters/inputs/male/180_Back.png",
+      "art/work/meshy-characters/inputs/male/270_Right.png"
+    ],
+    "multi_image_to_3d": {
+      "ai_model": "meshy-7.5",
+      "pose_mode": "t-pose",
+      "should_texture": true,
+      "enable_pbr": true,
+      "should_remesh": true,
+      "topology": "triangle",
+      "target_polycount": 35000,
+      "texture_prompt": "Semi-realistic young East Asian man, natural fair warm skin, short parted dark brown-black wavy hair with neatly tapered sides. Crisp white cotton short-sleeve button-up shirt with black-and-white floral patterned collar, thin black sleeve cuff trim, front button placket, pointed left chest pocket with small black-rimmed silver inverted triangle logo, back shoulder yoke with center box pleat. Matte black leather belt with brushed silver rectangular buckle. Straight-leg medium-blue washed denim jeans with realistic twill weave, stitched pockets, curved back pocket stitching, small brown leather back waist patch. Clean white leather low-top sneakers with white laces and white soles. Balanced neutral studio PBR materials, no baked harsh shadows."
+    },
+    "rig_model": {
+      "skeleton_template": "mixamo",
+      "height_meters": 1.75,
+      "include_fingers": true
+    },
+    "estimated_credits": {
+      "multi_image_to_3d": 30,
+      "check_rigging": 1,
+      "rig_model": 5,
+      "total": 36
+    }
+  },
+  "female": {
+    "inputs": [
+      "art/work/meshy-characters/inputs/female/000_Front.png",
+      "art/work/meshy-characters/inputs/female/090_Left.png",
+      "art/work/meshy-characters/inputs/female/180_Back.png",
+      "art/work/meshy-characters/inputs/female/270_Right.png"
+    ],
+    "multi_image_to_3d": {
+      "ai_model": "meshy-7.5",
+      "pose_mode": "t-pose",
+      "should_texture": true,
+      "enable_pbr": true,
+      "should_remesh": true,
+      "topology": "triangle",
+      "target_polycount": 45000,
+      "texture_prompt": "Semi-realistic young East Asian woman, natural fair skin, dark brown hair in an elegant low braided bun with soft parted bangs, sparkling silver floral drop earrings. Floor-length lavender-lilac tulle gown: high sapphire-blue and silver crystal beaded choker collar, sheer illusion mesh yoke and sheer back with vertical beaded spine line. Fitted sweetheart corset bodice with navy-sapphire beaded double-V lines and pastel pink-blue floral embroidery. Sheer gathered lavender-navy puff sleeves studded with sapphire gems and beaded cuffs. Flowing layered ruffled lilac tulle skirt with delicate pink, peach, and periwinkle floral embroidery vines. Neutral studio PBR fabrics, glossy crystals, soft tulle sheen, no baked harsh shadows."
+    },
+    "rig_model": {
+      "skeleton_template": "mixamo",
+      "height_meters": 1.70,
+      "include_fingers": true
+    },
+    "estimated_credits": {
+      "multi_image_to_3d": 30,
+      "check_rigging": 1,
+      "rig_model": 5,
+      "total": 36
+    }
+  }
+}
